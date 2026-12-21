@@ -9,7 +9,7 @@ Its eyes show what your coding agent is doing.
 
 [Download](https://github.com/oliveisland/releases/releases/latest) · [Website](#) · [Report a bug](https://github.com/oliveisland/releases/issues)
 
-PUT A GIF HERE
+
 
 </div>
 
