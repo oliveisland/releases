@@ -1,6 +1,6 @@
 <div align="center">
 
-# oLive Island
+# oLive
 
 **A tiny friend for your AI.**
 
