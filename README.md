@@ -7,7 +7,7 @@
 A small black island at the top of your Windows screen.
 Its eyes show what your coding agent is doing.
 
-[Download](https://github.com/oliveisland/releases/releases/latest) · [Website](#) · [Report a bug](https://github.com/oliveisland/releases/issues)
+[Download](https://github.com/oliveisland/releases/releases/latest) · [Website](useolive.app) · [Report a bug](https://github.com/oliveisland/releases/issues)
 
 
 
