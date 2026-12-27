@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://useolive.app"><img src="olive.webp" width="100%" alt="A small black island with a pair of eyes that look around, blink and change, over a blue evening sky."></a>
+  <a href="https://useolive.app"><img src="https://raw.githubusercontent.com/oliveisland/releases/aa55b2e286c59eb483efba4ff49dbfe78b47281f/olive.webp" width="100%" alt="A small black island with a pair of eyes that look around, blink and change, over a blue evening sky."></a>
 </p>
 
 <h1 align="center">A tiny friend for your AI.</h1>
@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/oliveisland/releases/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="download-dark.png"><img src="download-light.png" height="48" alt="Download for Windows"></picture></a>
+  <a href="https://github.com/oliveisland/releases/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oliveisland/releases/aa55b2e286c59eb483efba4ff49dbfe78b47281f/download-dark.png"><img src="https://raw.githubusercontent.com/oliveisland/releases/aa55b2e286c59eb483efba4ff49dbfe78b47281f/download-light.png" height="48" alt="Download for Windows"></picture></a>
 </p>
 
 <p align="center">
@@ -48,5 +48,5 @@ Found a bug, or have an idea? [Open an issue](https://github.com/oliveisland/rel
 <br>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="olive-white.png"><img src="olive-black.png" width="100%" alt="oLive"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oliveisland/releases/aa55b2e286c59eb483efba4ff49dbfe78b47281f/olive-white.png"><img src="https://raw.githubusercontent.com/oliveisland/releases/aa55b2e286c59eb483efba4ff49dbfe78b47281f/olive-black.png" width="100%" alt="oLive"></picture>
 </p>
