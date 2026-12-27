@@ -1,62 +1,52 @@
-<div align="center">
+<p align="center">
+  <a href="https://useolive.app"><img src="olive.webp" width="100%" alt="A small black island with a pair of eyes that look around, blink and change, over a blue evening sky."></a>
+</p>
 
-# oLive
+<h1 align="center">A tiny friend for your AI.</h1>
 
-**A tiny friend for your AI.**
+<p align="center">
+  oLive lives at the top of your screen and reacts to everything your AI does.<br>
+  Reading, thinking, stuck on a bug, proud of a fix: you can see it all in its eyes.
+</p>
 
-A small black island at the top of your Windows screen.
-Its eyes show what your coding agent is doing.
+<p align="center">
+  <a href="https://github.com/oliveisland/releases/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="download-dark.png"><img src="download-light.png" height="48" alt="Download for Windows"></picture></a>
+</p>
 
-[Download](https://github.com/oliveisland/releases/releases/latest) · [Website](https://useolive.app) · [Report a bug](https://github.com/oliveisland/releases/issues)
+<p align="center">
+  <a href="https://useolive.app">Website</a> &nbsp;·&nbsp;
+  <a href="https://useolive.app/changelog">What's new</a> &nbsp;·&nbsp;
+  <a href="https://github.com/oliveisland/releases/issues">Report a bug</a>
+</p>
 
+<br>
 
+## Getting started
 
-</div>
+1. Download **oLive-Setup** and open it. It needs no administrator rights.
+2. Connect your AI. One click, and one click takes it all out again.
+3. Look up. It's there.
 
----
+> [!NOTE]
+> oLive is new, so Windows may say it doesn't recognize it. If you downloaded it from this page, press **More info**, then **Run anyway**. If it came from anywhere else, don't open it.
 
-## What it does
+## Good to know
 
-oLive lives at the top of your screen and reacts to everything your AI does. Reading, thinking, stuck on a bug, proud of a fix: you can see it all in its eyes.
+- **More than twenty coding agents.** One click each.
+- **Three days, on us.** All of it. No account needed.
+- **Your words stay yours.** Nothing you write, type or copy leaves your computer, and nothing goes to us.
+- **Here on Windows.** Windows 10 or later. Coming to Mac.
 
-- **Watches your coding agents.** Claude Code, Codex, Antigravity CLI, Copilot, Cursor, OpenCode and Cline.
-- **Answer from the island.** When Claude Code asks to run something, allow or deny it right there.
-- **Pull down to ask.** Hold the island and pull it down to start a new chat, or write into a running session.
-- **Clipboard history.** Everything you copy, one shortcut away (`Ctrl` + `Alt` + `V`), with collections for what you want to keep.
-- **Widgets.** Usage limits, your day with AI, calendar, weather, water and more.
-- **A soul of its own.** Each oLive grows a temper and habits from how you work. 250+ handcrafted animations, drawn live.
-- **True Glass.** Open, the island turns to clear glass that bends whatever is behind it.
-- **Play nearby.** Islands on the same Wi-Fi find each other and play small games.
+## Say hello
 
-## Install
+Found a bug, or have an idea? [Open an issue](https://github.com/oliveisland/releases/issues), or write to support@useolive.app.
 
-1. Download the latest installer from [Releases](https://github.com/oliveisland/releases/releases/latest).
-2. Run it. oLive installs just for you, with no administrator rights.
-3. It appears at the top of your screen. That's it.
+<br>
 
-> **Windows SmartScreen:** if Windows says it protected your PC, choose **More info** and then **Run anyway**.
+<p align="center"><sub>oLive is an independent product, not affiliated with or endorsed by the makers of the tools it works with.</sub></p>
 
-## Requirements
+<br>
 
-- Windows 10 or later, including Windows 11
-- Mac coming soon
-
-## Privacy
-
-Nothing you write, type or copy leaves your computer, and nothing goes to us. Clipboard history stays in memory; only what you pin or put in a collection is saved, on your computer.
-
-oLive does not use your microphone, camera, location service or notifications. It starts with Windows only if you turn on **Startup** in Settings.
-
-## Pricing
-
-Every feature is free for three days, with no account to make. After that, buy a license once and enter the key in **Settings → Profile**. One payment, no subscription, updates included.
-
-## Feedback
-
-Found a bug or have an idea? [Open an issue](https://github.com/oliveisland/releases/issues).
-
----
-
-<div align="center">
-Made with care for people who work with AI.
-</div>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="olive-white.png"><img src="olive-black.png" width="100%" alt="oLive"></picture>
+</p>
